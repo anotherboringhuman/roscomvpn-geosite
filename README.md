@@ -30,8 +30,8 @@
 <table width="100%">
 <thead><tr><th align="left">Источник</th><th align="left">Ссылка</th></tr></thead>
 <tbody>
-<tr><td>🔗 GitHub Releases</td><td><a href="https://github.com/hydraponique/roscomvpn-geosite/releases/latest/download/geosite.dat">https://github.com/hydraponique/roscomvpn-geosite/releases/latest/download/geosite.dat</a></td></tr>
-<tr><td>⚡ jsDelivr CDN</td><td><a href="https://cdn.jsdelivr.net/gh/hydraponique/roscomvpn-geosite/release/geosite.dat">https://cdn.jsdelivr.net/gh/hydraponique/roscomvpn-geosite/release/geosite.dat</a></td></tr>
+<tr><td>🔗 GitHub Releases</td><td><a href="https://github.com/anotherboringhuman/roscomvpn-geosite/releases/latest/download/geosite.dat">https://github.com/anotherboringhuman/roscomvpn-geosite/releases/latest/download/geosite.dat</a></td></tr>
+<tr><td>⚡ jsDelivr CDN</td><td><a href="https://cdn.jsdelivr.net/gh/anotherboringhuman/roscomvpn-geosite/release/geosite.dat">https://cdn.jsdelivr.net/gh/anotherboringhuman/roscomvpn-geosite/release/geosite.dat</a></td></tr>
 </tbody>
 </table>
 
@@ -43,8 +43,8 @@
 <table width="100%">
 <thead><tr><th align="left">Формат</th><th align="left">Шаблон ссылки</th></tr></thead>
 <tbody>
-<tr><td>🔶 Mihomo (.mrs)</td><td><a href="https://cdn.jsdelivr.net/gh/hydraponique/roscomvpn-geosite/release/mihomo/">https://cdn.jsdelivr.net/gh/hydraponique/roscomvpn-geosite/release/mihomo/{категория}.mrs</a></td></tr>
-<tr><td>🟣 sing-box (.srs)</td><td><a href="https://cdn.jsdelivr.net/gh/hydraponique/roscomvpn-geosite/release/sing-box/">https://cdn.jsdelivr.net/gh/hydraponique/roscomvpn-geosite/release/sing-box/{категория}.srs</a></td></tr>
+<tr><td>🔶 Mihomo (.mrs)</td><td><a href="https://cdn.jsdelivr.net/gh/anotherboringhuman/roscomvpn-geosite/release/mihomo/">https://cdn.jsdelivr.net/gh/anotherboringhuman/roscomvpn-geosite/release/mihomo/{категория}.mrs</a></td></tr>
+<tr><td>🟣 sing-box (.srs)</td><td><a href="https://cdn.jsdelivr.net/gh/anotherboringhuman/roscomvpn-geosite/release/sing-box/">https://cdn.jsdelivr.net/gh/anotherboringhuman/roscomvpn-geosite/release/sing-box/{категория}.srs</a></td></tr>
 </tbody>
 </table>
 
