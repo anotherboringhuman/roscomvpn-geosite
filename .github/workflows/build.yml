@@ -332,7 +332,7 @@ jobs:
           done
 
       - name: Trigger routing update
-        if: success() && github.ref_name == 'master'
+        if: success() && github.ref_name == 'master' && github.repository == 'hydraponique/roscomvpn-geosite'
         uses: peter-evans/repository-dispatch@v3
         with:
           token: ${{ secrets.PAT_FOR_ROUTING }}
